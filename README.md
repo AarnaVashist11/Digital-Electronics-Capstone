@@ -21,7 +21,7 @@ An IoT-based early fire warning system using the ESP8266 NodeMCU. It monitors te
 
 | S.No | Name | Roll No. |
 |---|---|---|
-| 1 | Aarna Vashist | 2501730401 |
+| 1 | Aarna Vashist | 2601730401 |
 | 2 | Saumyata Shree | 2601730370 |
 | 3 | Monisha Shasmal | 2601730399 |
 | 4 | Prachi Kumari | 2601730392 |
